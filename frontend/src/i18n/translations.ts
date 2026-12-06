@@ -13,6 +13,7 @@ export interface Dictionary {
     eyebrow: string;
     title: string;
     intro: string;
+    statsTitle: string;
     stats: { value: string; label: string }[];
     logisticsTitle: string;
     logisticsNote: string;
@@ -56,8 +57,8 @@ export const translations: Record<Lang, Dictionary> = {
     nav: { about: "Sobre", advantages: "Vantagens", services: "Serviços", team: "Equipe", contact: "Contato" },
     hero: {
       eyebrow: "Vieira e Rabelo Nogueira · Advocacia",
-      title: "Investir na Bahia",
-      subtitle: "Guia jurídico e estratégico para empresas que pretendem investir e operar no Brasil",
+      title: "Segurança Jurídica para Investir e Operar na Bahia",
+      subtitle: "Assessoria jurídica integral para empresas nacionais e estrangeiras na estruturação de negócios e implantação industrial.",
       cta: "Fale com um Especialista",
       secondary: "Ver a jornada de implantação",
       location: "Camaçari · Bahia · Brasil",
@@ -76,10 +77,11 @@ export const translations: Record<Lang, Dictionary> = {
       eyebrow: "Por que Camaçari",
       title: "Um polo industrial consolidado, conectado ao mundo",
       intro: "O Polo Industrial de Camaçari reúne escala, cadeia produtiva instalada e acesso logístico direto a portos e aeroporto.",
+      statsTitle: "Números do Polo Industrial de Camaçari",
       stats: [
-        { value: "R$ 38 bi", label: "em investimentos" },
-        { value: "254", label: "empreendimentos" },
-        { value: "90+", label: "empresas" },
+        { value: "R$ 38 bi", label: "investidos no complexo" },
+        { value: "254", label: "empreendimentos na região" },
+        { value: "90+", label: "empresas instaladas" },
       ],
       logisticsTitle: "Logística estratégica",
       logisticsNote: "Distâncias a partir do Polo Industrial",
@@ -111,7 +113,7 @@ export const translations: Record<Lang, Dictionary> = {
         { title: "Trabalhista", text: "Relações de trabalho, contratação de equipes e conformidade trabalhista." },
         { title: "Contencioso Cível e Empresarial", text: "Contencioso cível e empresarial, negociação e resolução de disputas." },
         { title: "Imobiliário e Regulatório", text: "Aquisição e locação de imóveis, licenças e questões regulatórias." },
-        { title: "Assessoria Jurídica Contínua", text: "Acompanhamento jurídico contínuo da rotina da empresa." }
+        { title: "Assessoria Jurídica Contínua", text: "Acompanhamento jurídico contínuo da rotina da empresa." },
       ],
     },
     team: {
@@ -145,8 +147,8 @@ export const translations: Record<Lang, Dictionary> = {
     nav: { about: "About", advantages: "Advantages", services: "Services", team: "Team", contact: "Contact" },
     hero: {
       eyebrow: "Vieira e Rabelo Nogueira · Law Firm",
-      title: "Invest in Bahia",
-      subtitle: "A legal and strategic guide for companies planning to invest and operate in Brazil",
+      title: "Legal Certainty to Invest and Operate in Bahia",
+      subtitle: "Comprehensive legal counsel for domestic and foreign enterprises in business structuring and industrial setup.",
       cta: "Talk to a Specialist",
       secondary: "See the setup journey",
       location: "Camaçari · Bahia · Brazil",
@@ -165,10 +167,11 @@ export const translations: Record<Lang, Dictionary> = {
       eyebrow: "Why Camaçari",
       title: "An established industrial complex, connected to the world",
       intro: "The Camaçari Industrial Complex combines scale, an established supply chain and direct logistics access to ports and the airport.",
+      statsTitle: "Camaçari Industrial Complex Figures",
       stats: [
-        { value: "R$ 38 bn", label: "in investments" },
-        { value: "254", label: "projects" },
-        { value: "90+", label: "companies" },
+        { value: "R$ 38 bn", label: "invested in the complex" },
+        { value: "254", label: "projects in the region" },
+        { value: "90+", label: "operating companies" },
       ],
       logisticsTitle: "Strategic logistics",
       logisticsNote: "Distances from the Industrial Complex",
@@ -200,7 +203,7 @@ export const translations: Record<Lang, Dictionary> = {
         { title: "Labor & Employment", text: "Labor relations, hiring and employment compliance." },
         { title: "Civil & Business Litigation", text: "Civil and business litigation, negotiation and dispute resolution." },
         { title: "Real Estate & Regulatory", text: "Property acquisition and leasing, licensing and regulatory matters." },
-        { title: "Ongoing Legal Counsel", text: "Continuous legal support for the company's daily operations." }
+        { title: "Ongoing Legal Counsel", text: "Continuous legal support for the company's daily operations." },
       ],
     },
     team: {
@@ -234,8 +237,8 @@ export const translations: Record<Lang, Dictionary> = {
     nav: { about: "关于我们", advantages: "优势", services: "服务", team: "团队", contact: "联系" },
     hero: {
       eyebrow: "Vieira e Rabelo Nogueira · 律师事务所",
-      title: "投资巴伊亚",
-      subtitle: "为计划在巴西投资和运营的企业提供法律与战略指南",
+      title: "保障在巴伊亚投资与运营的法律安全",
+      subtitle: "为本国及外国企业在业务架构和工业落地方面提供全方位的法律顾问服务。",
       cta: "咨询专家",
       secondary: "查看落地流程",
       location: "卡马萨里 · 巴伊亚州 · 巴西",
@@ -254,10 +257,11 @@ export const translations: Record<Lang, Dictionary> = {
       eyebrow: "为什么选择卡马萨里",
       title: "成熟的工业园区，连接世界",
       intro: "卡马萨里工业园区兼具规模、完善的产业链以及通往港口和机场的直接物流通道。",
+      statsTitle: "卡马萨里工业园区核心数据",
       stats: [
-        { value: "380亿雷亚尔", label: "投资总额" },
-        { value: "254", label: "个项目" },
-        { value: "90+", label: "家企业" },
+        { value: "380亿雷亚尔", label: "园区累计投资" },
+        { value: "254", label: "个区域项目" },
+        { value: "90+", label: "家入驻企业" },
       ],
       logisticsTitle: "战略物流",
       logisticsNote: "距工业园区的距离",
@@ -289,7 +293,7 @@ export const translations: Record<Lang, Dictionary> = {
         { title: "劳动与雇佣", text: "劳动关系、员工招聘及劳动合规。" },
         { title: "民商事诉讼", text: "民事与商业诉讼、谈判及争议解决。" },
         { title: "房地产与监管", text: "不动产购置与租赁、许可及监管事务。" },
-        { title: "持续法律顾问", text: "为企业日常运营提供持续法律顾问服务。" }
+        { title: "持续法律顾问", text: "为企业日常运营提供持续法律顾问服务。" },
       ],
     },
     team: {

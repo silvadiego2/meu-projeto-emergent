@@ -23,13 +23,18 @@ export const Advantages = () => {
           <Reveal className="lg:col-span-8">
             <div className="relative h-full overflow-hidden bg-navy p-10 lg:p-14" data-testid="polo-stats-card">
               <img src={POLO_IMG} alt="" className="absolute inset-0 h-full w-full object-cover opacity-20 grayscale" />
-              <div className="relative grid gap-10 sm:grid-cols-3">
-                {a.stats.map((s, i) => (
-                  <div key={i} className="border-t border-gold/60 pt-6" data-testid={`polo-stat-${i}`}>
-                    <p className="font-serif text-4xl text-white lg:text-5xl">{s.value}</p>
-                    <p className="mt-3 text-sm uppercase tracking-[0.18em] text-white/60">{s.label}</p>
-                  </div>
-                ))}
+              <div className="relative">
+                <p className="mb-8 text-xs font-semibold uppercase tracking-[0.25em] text-gold">
+                  {a.statsTitle}
+                </p>
+                <div className="grid gap-10 sm:grid-cols-3">
+                  {a.stats.map((s, i) => (
+                    <div key={i} className="border-t border-gold/60 pt-6" data-testid={`polo-stat-${i}`}>
+                      <p className="font-serif text-4xl text-white lg:text-5xl">{s.value}</p>
+                      <p className="mt-3 text-sm uppercase tracking-[0.18em] text-white/60">{s.label}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </Reveal>
@@ -58,4 +63,3 @@ export const Advantages = () => {
     </section>
   );
 };
-  
