@@ -4,7 +4,6 @@ import { toast } from "sonner";
 import { Send } from "lucide-react";
 import { useLanguage } from "../i18n/LanguageContext";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 const EMPTY = { name: "", email: "", message: "" };
 const fieldClass =
   "w-full border-0 border-b border-white/20 bg-transparent px-0 py-3 text-white placeholder:text-white/35 transition-colors duration-300 focus:border-gold focus:outline-none focus:ring-0";
@@ -22,7 +21,7 @@ export const ContactForm = () => {
     e.preventDefault();
     setSending(true);
     try {
-      await axios.post(`${API}/contact`, { ...form, language: lang });
+      await axios.post("/enviar.php", { ...form, language: lang });
       toast.success(c.success);
       setForm(EMPTY);
     } catch {
