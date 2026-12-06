@@ -38,12 +38,17 @@ export const Advantages = () => {
               </div>
             </div>
           </Reveal>
+          
           <Reveal delay={100} className="lg:col-span-4">
             <div className="flex h-full flex-col justify-between border border-concrete-dark bg-sand p-10">
-              <h3 className="font-serif text-2xl text-navy">{a.logisticsTitle}</h3>
-              <p className="mt-6 text-sm text-ink-soft">{a.logisticsNote}</p>
+              <div>
+                <h3 className="font-serif text-2xl text-navy">{a.logisticsTitle}</h3>
+                <p className="mt-4 text-sm leading-relaxed text-ink-soft">{a.logisticsDesc}</p>
+              </div>
+              <p className="mt-6 text-xs uppercase tracking-wider text-ink-soft/70">{a.logisticsNote}</p>
             </div>
           </Reveal>
+
           {a.logistics.map((l, i) => {
             const Icon = LOGISTICS_ICONS[i];
             return (

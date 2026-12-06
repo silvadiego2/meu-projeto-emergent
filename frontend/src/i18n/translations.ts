@@ -17,6 +17,7 @@ export interface Dictionary {
     stats: { value: string; label: string }[];
     logisticsTitle: string;
     logisticsNote: string;
+    logisticsDesc: string; // <-- Adicionado aqui
     logistics: { name: string; distance: string }[];
   };
   roadmap: { eyebrow: string; title: string; intro: string; steps: Step[] };
@@ -85,6 +86,7 @@ export const translations: Record<Lang, Dictionary> = {
       ],
       logisticsTitle: "Logística estratégica",
       logisticsNote: "Distâncias a partir do Polo Industrial",
+      logisticsDesc: "Integração rodoviária de excelência através da Via Parafuso (BA-535) e BR-324, garantindo escoamento ágil.",
       logistics: [
         { name: "Aeroporto", distance: "30 km" },
         { name: "Terminal de Aratu", distance: "24 km" },
@@ -175,6 +177,7 @@ export const translations: Record<Lang, Dictionary> = {
       ],
       logisticsTitle: "Strategic logistics",
       logisticsNote: "Distances from the Industrial Complex",
+      logisticsDesc: "Outstanding road integration via Via Parafuso (BA-535) and BR-324, ensuring efficient cargo dispatch.",
       logistics: [
         { name: "Airport", distance: "30 km" },
         { name: "Aratu Terminal", distance: "24 km" },
@@ -265,6 +268,7 @@ export const translations: Record<Lang, Dictionary> = {
       ],
       logisticsTitle: "战略物流",
       logisticsNote: "距工业园区的距离",
+      logisticsDesc: "通过帕拉富索公路 (Via Parafuso/BA-535) 和 BR-324 高速公路实现卓越的公路直连，确保高效的物流运转。",
       logistics: [
         { name: "机场", distance: "30 公里" },
         { name: "阿拉图码头", distance: "24 公里" },
